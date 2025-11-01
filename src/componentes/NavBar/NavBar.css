@@ -1,0 +1,29 @@
+header {
+  width: 100%;
+}
+
+header nav {
+  display: flex;
+  align-items: center;        /* centra verticalmente */
+  justify-content: space-between; /* logo a la izq, links a la der */
+  padding: 12px 16px;
+  border-bottom: 1px solid #eee;
+  box-sizing: border-box;
+}
+
+header nav h1 {
+  margin: 0;                  /* que el h1 no empuje nada */
+}
+
+header nav ul {
+  display: flex;              /* links en línea */
+  gap: 16px;                  /* espacio entre links */
+  list-style: none;           /* sin viñetas */
+  margin: 0;
+  padding: 0;
+}
+
+header nav a {
+  text-decoration: none;
+  color: inherit;
+}
