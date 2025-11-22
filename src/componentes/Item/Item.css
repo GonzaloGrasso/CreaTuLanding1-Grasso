@@ -1,0 +1,61 @@
+.cardProducto {
+  background: radial-gradient(circle at top, #111827 0, #020617 60%);
+  border-radius: 1.25rem;
+  width: 18rem;
+  padding: 1.25rem 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.7);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, translate 0.2s ease;
+}
+
+.cardProducto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.85);
+}
+
+.cardProducto img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 0.3rem;
+}
+
+.cardProducto h3 {
+  margin: 0.2rem 0;
+  font-size: 1rem;
+}
+
+.cardProducto p {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+/* Botones */
+.cardProducto button {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  color: #f9fafb;
+  font-size: 0.9rem;
+  border: none;
+  padding: 0.45rem 1.2rem;
+  border-radius: 999px;
+  margin-top: 0.4rem;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.cardProducto button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 30px rgba(59, 130, 246, 0.45);
+}
+
+.cardProducto button a {
+  color: #f9fafb;
+  text-decoration: none;
+}

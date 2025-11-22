@@ -1,0 +1,7 @@
+.contenedorProductos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2.5rem 0 1.5rem;
+}

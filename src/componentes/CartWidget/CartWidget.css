@@ -1,5 +1,23 @@
-.IconoCarrito{
-    display: 'flex'; 
-    align-items: 'center';
-     gap: '6px' 
+.IconoCarrito {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  text-decoration: none;
+
+  background: radial-gradient(circle at top left, #22c55e 0, #16a34a 45%, #065f46 100%);
+  box-shadow: 0 10px 25px rgba(22, 163, 74, 0.6);
+  color: #ecfdf5;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.cart-icon {
+  font-size: 1.1rem;
+}
+
+.contador-carrito {
+  min-width: 1.3rem;
+  text-align: center;
 }
